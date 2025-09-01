@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo de Cursos</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-gray-50">
+
+<!-- Encabezado -->
+<header class="bg-gray-900 text-white py-6 px-8 flex items-center justify-between">
+    <h1 class="text-3xl font-bold">Catálogo de cursos</h1>
+<button class="flex items-center gap-2 bg-gray-800 hover:bg-gray-700 px-4 py-2 rounded text-white font-semibold"
+    onclick="window.location.href='informacionSegura.html'">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+            d="M12 15.5a3.5 3.5 0 100-7 3.5 3.5 0 000 7zm7.5-3.5a7.5 7.5 0 01-1.05 3.86l1.42 1.42a1 1 0 01-1.41 1.41l-1.42-1.42A7.5 7.5 0 0112 19.5a7.5 7.5 0 01-3.86-1.05l-1.42 1.42a1 1 0 01-1.41-1.41l1.42-1.42A7.5 7.5 0 014.5 12a7.5 7.5 0 011.05-3.86l-1.42-1.42a1 1 0 011.41-1.41l1.42 1.42A7.5 7.5 0 0112 4.5a7.5 7.5 0 013.86 1.05l1.42-1.42a1 1 0 011.41 1.41l-1.42 1.42A7.5 7.5 0 0119.5 12z" />
+    </svg>
+    Configuración
+</button>
+</header>
+
+    <!-- Tabs de categorías -->
+    <nav class="bg-white border-b border-gray-200 px-8 py-4">
+        <ul class="flex space-x-6 text-sm font-medium">
+            <li><button class="border-b-2 border-blue-600 pb-2 text-blue-700">Conocimiento general</button></li>
+        </ul>
+    </nav>
+
+    <!-- Grid de cursos -->
+    <main class="p-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6">
+            <!-- Tarjeta de curso -->
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+            onclick="window.location.href='moduloAprendizaje.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Obten tu casa</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='matematicas.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Matematicas</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='fisica.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Fisica</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+            
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='ingles.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Ingles</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='historia.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Historia</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+            
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='geografia.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Geografía</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='biologia.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Biologia</h2>
+                <div class="text-right  text-blue-600 text-xl">→</div>
+            </button>
+
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='quimica.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Quimica</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='logica.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Logica</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+                onclick="window.location.href='programacion.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Programación</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+            
+            <button class="bg-white border border-gray-200 p-4 rounded hover:shadow transition"
+            onclick="window.location.href='medioAmbiente.html'">
+                <p class="text-xs text-gray-500 mb-1">Conocimiento general</p>
+                <h2 class="font-bold text-lg mb-2">Medio ambiente</h2>
+                <div class="text-right text-blue-600 text-xl">→</div>
+            </button>
+        </div>
+    </main>
+
+</body>
+
+</html>
